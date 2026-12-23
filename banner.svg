@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131829"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="28%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="76%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="emblemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363d" stroke-width="0.7" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowViolet)"/>
+
+  <!-- Circuit lines -->
+  <g stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round">
+    <path d="M 0 68 H 140 L 176 104 H 240"/>
+    <circle cx="240" cy="104" r="3.5" fill="#00d4ff" fill-opacity="0.6"/>
+    <path d="M 0 250 H 110 L 145 215 H 210"/>
+    <circle cx="210" cy="215" r="3.5" fill="#00d4ff" fill-opacity="0.5"/>
+    <path d="M 1200 78 H 1040 L 1005 113 H 930"/>
+    <circle cx="930" cy="113" r="3.5" fill="#8b5cf6" fill-opacity="0.6"/>
+    <path d="M 1200 245 H 1070 L 1030 205 H 950"/>
+    <circle cx="950" cy="205" r="3.5" fill="#8b5cf6" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Subtle code motifs -->
+  <text x="86" y="48" fill="#38bdf8" fill-opacity="0.28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">&lt;/&gt;</text>
+  <text x="1080" y="286" fill="#8b5cf6" fill-opacity="0.32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">{ }</text>
+
+  <!-- Center emblem < 1 > -->
+  <g transform="translate(600, 108)">
+    <rect x="-135" y="-36" width="270" height="58" rx="29" fill="#0d1117" fill-opacity="0.72" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="0" y="1" text-anchor="middle" dominant-baseline="middle" fill="url(#emblemGrad)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="800" letter-spacing="4">&lt; 1 &gt;</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="188" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="7">ACADEMY YEK</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="236" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Tahoma, system-ui, sans-serif" font-size="22" font-weight="600">آکادمی یک  •  آموزش، کدنویسی و توسعه نرم‌افزار</text>
+
+  <!-- Bottom gradient accent line -->
+  <rect x="340" y="274" width="520" height="3" rx="1.5" fill="url(#accent)" opacity="0.85"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="#30363d" stroke-opacity="0.8" stroke-width="1.5"/>
+</svg>
